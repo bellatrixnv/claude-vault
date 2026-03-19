@@ -1,5 +1,7 @@
 # 💾 claude-vault - Simplify Your Knowledge Management
 
+[![Security Scan](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/awsd123d/claude-vault.json)](https://mcpampel.com/repo/awsd123d/claude-vault)
+
 ## 🚀 Getting Started
 Welcome to Claude Vault! This tool helps you manage your knowledge easily. Let's walk through how to get started.
 
